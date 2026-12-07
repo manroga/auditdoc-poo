@@ -1,0 +1,92 @@
+﻿{
+  "reglas": [
+    {
+      "tipo": "contenido",
+      "codigo": "R-01",
+      "prioridad": "PRIORITARIA",
+      "seccion": "Resumen Ejecutivo",
+      "texto_requerido": "Resumen Ejecutivo",
+      "activa": true
+    },
+    {
+      "tipo": "contenido",
+      "codigo": "R-02",
+      "prioridad": "ALTA",
+      "seccion": "Alcance",
+      "texto_requerido": "Alcance del servicio",
+      "activa": true
+    },
+    {
+      "tipo": "contenido",
+      "codigo": "R-03",
+      "prioridad": "ALTA",
+      "seccion": "Riesgos",
+      "texto_requerido": "Matriz de riesgos",
+      "activa": true
+    },
+    {
+      "tipo": "contenido",
+      "codigo": "R-04",
+      "prioridad": "MEDIA",
+      "seccion": "Cambios",
+      "texto_requerido": "Control de cambios",
+      "activa": true
+    },
+    {
+      "tipo": "contenido",
+      "codigo": "R-05",
+      "prioridad": "MEDIA",
+      "seccion": "Capacidad",
+      "texto_requerido": "Capacidad operativa",
+      "activa": true
+    },
+    {
+      "tipo": "contenido",
+      "codigo": "R-06",
+      "prioridad": "BAJA",
+      "seccion": "Observaciones",
+      "texto_requerido": "Observaciones generales",
+      "activa": true
+    },
+    {
+      "tipo": "umbral_fecha",
+      "codigo": "R-07",
+      "prioridad": "PRIORITARIA",
+      "seccion": "Indicadores",
+      "texto_requerido": "Disponibilidad",
+      "umbral_minimo": 99.0,
+      "validar_mes_actual": true,
+      "activa": true
+    },
+    {
+      "tipo": "umbral_fecha",
+      "codigo": "R-08",
+      "prioridad": "ALTA",
+      "seccion": "Indicadores",
+      "texto_requerido": "Cumplimiento",
+      "umbral_minimo": 95.0,
+      "validar_mes_actual": true,
+      "activa": true
+    },
+    {
+      "tipo": "umbral_fecha",
+      "codigo": "R-09",
+      "prioridad": "MEDIA",
+      "seccion": "Continuidad",
+      "texto_requerido": "Pruebas de continuidad",
+      "umbral_minimo": 90.0,
+      "validar_mes_actual": true,
+      "activa": true
+    },
+    {
+      "tipo": "umbral_fecha",
+      "codigo": "R-10",
+      "prioridad": "BAJA",
+      "seccion": "Mejora Continua",
+      "texto_requerido": "Plan de mejora",
+      "umbral_minimo": 80.0,
+      "validar_mes_actual": false,
+      "activa": true
+    }
+  ]
+}
