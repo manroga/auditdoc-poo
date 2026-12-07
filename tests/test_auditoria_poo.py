@@ -42,7 +42,10 @@ class TestAuditDocPOO(unittest.TestCase):
         doc.add_paragraph("Observaciones generales registradas.")
 
         doc.add_heading("Indicadores", level=1)
-        doc.add_paragraph("Disponibilidad: 99.5% y Cumplimiento: 92.0% en fecha 2026-12-07.")
+        doc.add_paragraph("Disponibilidad: 99.5% en fecha 2026-12-07.")
+
+        doc.add_heading("Cumplimiento", level=1)
+        doc.add_paragraph("Cumplimiento: 92.0% en fecha 2026-12-07.")
 
         doc.add_heading("Continuidad", level=1)
         doc.add_paragraph("Pruebas de continuidad: 96% con fecha 2026-12-07.")
@@ -109,3 +112,4 @@ class TestAuditDocPOO(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
