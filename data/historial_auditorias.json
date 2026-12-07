@@ -1,0 +1,172 @@
+[
+  {
+    "timestamp": "2026-12-07T14:45:07",
+    "fecha_referencia": "2026-11-25",
+    "archivo": "C:\\Users\\marojas\\OneDrive - Indra\\Documentos\\POO\\auditdoc_poo\\docs_prueba\\informe_prueba.docx",
+    "total_hallazgos": 11,
+    "estado": "CON_HALLAZGOS",
+    "hallazgos": [
+      {
+        "codigo_regla": "R-07",
+        "prioridad": "PRIORITARIA",
+        "seccion": "Indicadores",
+        "detalle": "No se encontró fecha correspondiente al mes en curso (2026-11).",
+        "revisiones": 0,
+        "max_revisiones": 3
+      },
+      {
+        "codigo_regla": "R-02",
+        "prioridad": "ALTA",
+        "seccion": "Alcance",
+        "detalle": "Falta el contenido obligatorio 'Alcance del servicio' en 'Alcance'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-03",
+        "prioridad": "ALTA",
+        "seccion": "Riesgos",
+        "detalle": "Falta el contenido obligatorio 'Matriz de riesgos' en 'Riesgos'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-08",
+        "prioridad": "ALTA",
+        "seccion": "Indicadores",
+        "detalle": "Falta el contenido obligatorio 'Cumplimiento' en 'Indicadores'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-08",
+        "prioridad": "ALTA",
+        "seccion": "Indicadores",
+        "detalle": "No se encontró fecha correspondiente al mes en curso (2026-11).",
+        "revisiones": 0,
+        "max_revisiones": 3
+      },
+      {
+        "codigo_regla": "R-04",
+        "prioridad": "MEDIA",
+        "seccion": "Cambios",
+        "detalle": "Falta el contenido obligatorio 'Control de cambios' en 'Cambios'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-05",
+        "prioridad": "MEDIA",
+        "seccion": "Capacidad",
+        "detalle": "Falta el contenido obligatorio 'Capacidad operativa' en 'Capacidad'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-09",
+        "prioridad": "MEDIA",
+        "seccion": "Continuidad",
+        "detalle": "Falta el contenido obligatorio 'Pruebas de continuidad' en 'Continuidad'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-09",
+        "prioridad": "MEDIA",
+        "seccion": "Continuidad",
+        "detalle": "No se encontró fecha correspondiente al mes en curso (2026-11).",
+        "revisiones": 0,
+        "max_revisiones": 3
+      },
+      {
+        "codigo_regla": "R-06",
+        "prioridad": "BAJA",
+        "seccion": "Observaciones",
+        "detalle": "Falta el contenido obligatorio 'Observaciones generales' en 'Observaciones'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-10",
+        "prioridad": "BAJA",
+        "seccion": "Mejora Continua",
+        "detalle": "Falta el contenido obligatorio 'Plan de mejora' en 'Mejora Continua'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-07T15:53:59",
+    "fecha_referencia": "2026-12-07",
+    "archivo": "C:/Users/marojas/OneDrive - Indra/Documentos/POO/auditdoc_poo/docs_prueba/informe_prueba.docx",
+    "total_hallazgos": 8,
+    "estado": "CON_HALLAZGOS",
+    "hallazgos": [
+      {
+        "codigo_regla": "R-02",
+        "prioridad": "ALTA",
+        "seccion": "Alcance",
+        "detalle": "Falta el contenido obligatorio 'Alcance del servicio' en 'Alcance'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-03",
+        "prioridad": "ALTA",
+        "seccion": "Riesgos",
+        "detalle": "Falta el contenido obligatorio 'Matriz de riesgos' en 'Riesgos'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-08",
+        "prioridad": "ALTA",
+        "seccion": "Indicadores",
+        "detalle": "Falta el contenido obligatorio 'Cumplimiento' en 'Indicadores'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-04",
+        "prioridad": "MEDIA",
+        "seccion": "Cambios",
+        "detalle": "Falta el contenido obligatorio 'Control de cambios' en 'Cambios'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-05",
+        "prioridad": "MEDIA",
+        "seccion": "Capacidad",
+        "detalle": "Falta el contenido obligatorio 'Capacidad operativa' en 'Capacidad'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-09",
+        "prioridad": "MEDIA",
+        "seccion": "Continuidad",
+        "detalle": "Falta el contenido obligatorio 'Pruebas de continuidad' en 'Continuidad'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-06",
+        "prioridad": "BAJA",
+        "seccion": "Observaciones",
+        "detalle": "Falta el contenido obligatorio 'Observaciones generales' en 'Observaciones'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      },
+      {
+        "codigo_regla": "R-10",
+        "prioridad": "BAJA",
+        "seccion": "Mejora Continua",
+        "detalle": "Falta el contenido obligatorio 'Plan de mejora' en 'Mejora Continua'.",
+        "revisiones": 0,
+        "max_revisiones": 2
+      }
+    ]
+  }
+]
